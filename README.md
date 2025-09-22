@@ -69,15 +69,15 @@ All endpoints that require authentication must include the header:
 
 | Method | Endpoint | Description | Query Params                          |
 |--------|----------|-------------|---------------------------------------|
-| GET    | `/totalByCategory` | Get total expenses grouped by category | Optional: `month`, `year`             |
-| GET    | `/overallTotal` | Get total expenses for the user | Optional: `category`, `month`, `year` |
+| GET    | `/expenses/totalByCategory` | Get total expenses grouped by category | Optional: `month`, `year`             |
+| GET    | `/espenses/overallTotal` | Get total expenses for the user | Optional: `category`, `month`, `year` |
 
 ---
 
 ## Example Request
 
 ```bash
-curl -X GET "http://localhost:8080/totalByCategory?month=9&year=2025" \
+curl -X GET "http://localhost:8080/expenses/totalByCategory?month=9&year=2025" \
      -H "Authorization: Bearer <JWT_TOKEN>"
 ```
 ## Response:
